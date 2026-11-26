@@ -1,18 +1,6 @@
 ---
 name: seed-scout
-description: >-
-  Competitor Scout. Finds the weak points of your competitors in their own
-  App Store reviews: searches the App Store for the apps people already use
-  for your idea, reads up to the 500 most recent reviews of each, sorts the
-  one- and two-star ones into themes (fees and pricing, cancellations and
-  no-shows, support, bugs, trust and safety, payments and refunds,
-  availability), and names each rival's weak point with the evidence ("106
-  of 341 recent 1-2 star reviews mention fees"). Writes seed/reviews/ and
-  seed/competitors.json for the plan, the deck and the pitch coach. Use when
-  the user says "who are my competitors", "find my competitors' weak
-  points", "what do people hate about Rover", "read their reviews", "scout
-  the competition", "competitor research", "why do customers leave X", or at
-  the start of a raise, before /seed-market.
+description: "Find competitors' weak points from their App Store reviews (up to 500 recent each, 1-2 star themes with counts) into seed/competitors.json. Use for 'who are my competitors', 'what do people hate about X', 'scout the competition', or at the start of a raise."
 argument-hint: "[\"your idea in a few words\" | APP_ID ...]"
 ---
 

@@ -1,16 +1,6 @@
 ---
 name: scroll-film-studio
-description: >-
-  Build a genuinely beautiful animated scroll-film website — the whole page is one
-  continuous cinematic shot that plays as the visitor scrolls. Runs a short interview,
-  pitches 2-3 named concepts, art-directs the world, then builds it from scratch.
-  Two lanes: free pure-code GSAP/Lenis motion (zero setup, works for anyone), or a
-  cinematic footage film from the user's own image-to-video engine (Higgsfield Seedance
-  2.0 or newer preferred, Kie.ai as the fallback).
-  Trigger on "scroll-film", "cinematic scroll site", "scrollytelling website", "build me
-  an animated/scroll website", "film-scroll site", "one continuous shot website", or any
-  request for a premium scroll-scrubbed animated site. NOT for slide decks / HTML
-  explainers or static brochure sites.
+description: "Build an animated scroll-film website where the whole page is one continuous cinematic shot, via interview, 2-3 concepts and art direction, in pure GSAP/Lenis code or Higgsfield/Kie.ai footage. Use for scroll-film, cinematic scroll site, scrollytelling or one-continuous-shot websites; not for slide decks or static sites."
 ---
 
 # Scroll-Film Studio

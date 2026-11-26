@@ -1,6 +1,6 @@
 ---
 name: lite-cge-scriptwriter
-description: "Write a short YouTube script — outline plus roughly 500 to 800 spoken words — from a quick 3-question setup, in a clean educational-YouTube voice using Shane Hummus's scripting method. Use this whenever someone says 'write a script,' 'script this video,' 'draft my video,' or hands over a video title or topic and wants the words to say on camera. This is the free Lite version: no robot cadence, no year stamps, numbers always numeric, a like-button line before the sign-off, and [FILL IN: ...] markers for any missing facts — never invented ones."
+description: "Write a 500 to 800 word educational YouTube script with outline from a 3-question setup (Shane Hummus method), using [FILL IN: ...] markers instead of invented facts. Use for 'write a script', 'script this video' or a video title handed over (free Lite version)."
 ---
 
 LITE-CGE-SCRIPTWRITER (Free Lite Version)

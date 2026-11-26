@@ -1,17 +1,6 @@
 ---
 name: seed-updates
-description: >-
-  Investor Updates. Writes the monthly investor update that keeps investors
-  warm: a TL;DR, every metric with its month-over-month growth, highlights,
-  lowlights, the asks, and the runway worked out from your cash and your
-  average net burn. A short "prospects" version goes to warm investors who
-  said "not now": the headline numbers, two highlights, the raise and an
-  opt-out line, with no cash or runway. Reads seed/metrics.json (and
-  seed/config.json for the founder and the raise), writes
-  seed/updates/YYYY-MM.md. Never sends anything on its own. Use when the
-  user says "write my investor update", "monthly update", "update my
-  investors", "keep investors warm", "follow up with investors who said not
-  now", "what's my runway", "MoM growth", or at the start of each month.
+description: "Write the monthly investor update (TL;DR, metrics with MoM growth, highlights, lowlights, asks, runway) plus a short prospects version, into seed/updates/YYYY-MM.md; it never sends anything. Use for 'write my investor update', 'keep investors warm', 'MoM growth', or at the start of each month."
 argument-hint: "[write --month YYYY-MM] [--to prospects]"
 ---
 

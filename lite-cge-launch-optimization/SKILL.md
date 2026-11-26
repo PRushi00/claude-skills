@@ -1,6 +1,6 @@
 ---
 name: lite-cge-launch-optimization
-description: "Diagnose why a YouTube video underperformed and turn it into one specific fix for the next upload, using Shane Hummus's launch feedback loop. Use this whenever someone says their video flopped, isn't getting views, has a low click-through rate, has bad retention, or asks 'what went wrong with my video,' 'should I change my thumbnail,' or 'why did this video die' — even casually. This is the free Lite version: it reads the real numbers, names the single failure point, and prescribes one fix."
+description: "Diagnose why a YouTube video underperformed (views, CTR, retention, thumbnail) and prescribe one specific fix for the next upload, using Shane Hummus's launch feedback loop. Use when someone says a video flopped or asks what went wrong, even casually (free Lite version)."
 ---
 
 LITE-CGE-LAUNCH-OPTIMIZATION (Free Lite Version)

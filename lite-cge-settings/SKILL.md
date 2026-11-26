@@ -1,6 +1,6 @@
 ---
 name: lite-cge-settings
-description: "Walk a creator through the 5 highest-impact things smart YouTubers do immediately after uploading a video — transcript/hook audit, SEO description, pinned comment, thumbnail poll, and mid-roll placement — with a ready-to-use prompt for each, based on Shane Hummus's post-upload workflow. Use this whenever someone says 'I just uploaded a video,' asks what to do after uploading, or mentions post-upload work, video descriptions, pinned comments, community posts, or mid-roll ads — even casually. This is the free Lite version."
+description: "Walk a creator through the 5 highest-impact post-upload YouTube steps (hook audit, SEO description, pinned comment, thumbnail poll, mid-roll placement) with a ready prompt for each. Use when someone just uploaded or asks about descriptions, pinned comments, community posts or mid-rolls (free Lite version)."
 ---
 
 LITE-CGE-SETTINGS — Post-Upload Workflow (Free Lite Version)

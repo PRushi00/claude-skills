@@ -1,6 +1,6 @@
 ---
 name: rtf
-description: Give it a YouTube URL and it returns a word level timestamped transcript (an RTF) plus the moments in the video where a graphic would actually earn its place — each with in and out timecodes, the words underneath, why it was picked, and what to put there. Also reads the picture to say where the speaker sits and which part of the frame stays free. Trigger on "/rtf", "RTF this video", "transcript with timestamps", "word level transcript", "where should I add graphics", "find the moments in this video", "timestamp this video", or any YouTube URL handed over with a request for a transcript or for insert points.
+description: "Turn a YouTube URL into a word-level timestamped transcript (RTF) plus the moments where a graphic earns its place, with timecodes, reasons, suggested content and free frame areas. Use for /rtf, 'RTF this video', 'word level transcript', 'where should I add graphics', or a YouTube URL with a transcript request."
 ---
 
 # /rtf — a YouTube URL in, a timestamped transcript and the moments out

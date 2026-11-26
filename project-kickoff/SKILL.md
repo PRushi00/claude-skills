@@ -1,6 +1,6 @@
 ---
 name: project-kickoff
-description: Start any new project with Nandan on Windows — hackathon, website, AI, media, research, product, data, automation or stock research. Use when he says he is starting or entering a new project or hackathon, or shares this file. Chooses which of his 11 guides apply, loads them, lists the skills and MCPs needed, checks connections, and sets up CLAUDE.md and PROJECT_STATE.md.
+description: "Start any new project on Windows (hackathon, website, AI, media, research, product, data, automation, stocks): load the right guides, list needed skills and MCPs, check connections, and set up CLAUDE.md and PROJECT_STATE.md. Use when Nandan is starting a new project or hackathon, or shares this file."
 ---
 
 # Project Kickoff

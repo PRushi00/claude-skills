@@ -1,6 +1,6 @@
 ---
 name: design-teardown
-description: Compare any two products or websites and turn the difference into a spec you can build. Measures both sites from live computed CSS, produces a token diff, an ordered fix list, an interactive dark HTML teardown, and optionally a matching Notion page. Trigger on "/design-teardown", "compare my site to X", "teardown X vs Y", "why does their site look better than mine", "design teardown of X", or any request to benchmark one product's design against another. NOT for building a new site from scratch (use a website builder skill) and NOT for a single site review with no reference to compare against.
+description: "Compare two products or websites from live computed CSS and output a token diff, an ordered fix list and an interactive HTML teardown (optionally a Notion page). Use for /design-teardown, 'compare my site to X', 'teardown X vs Y', 'why does their site look better'; not for building a site or reviewing a single site."
 ---
 
 # Design Teardown

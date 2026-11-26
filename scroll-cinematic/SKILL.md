@@ -1,6 +1,6 @@
 ---
 name: scroll-cinematic
-description: Build an award-winning "3D scroll" website of ANY kind from ONE prompt — product launch, portfolio, agency, contractor/home-services, restaurant, real estate, personal brand, event, app, etc. Generates a high-end cinematic hero visual + clips (360° orbit, fly-through, reveal, explode, parallax) fitting the site's subject with the Higgsfield MCP, slices them into a scroll-scrubbed canvas frame sequence with ffmpeg, builds a branded multi-section site (Lenis smooth scroll + scroll reveals), and launches it on localhost. Use when the user asks for a "3D scroll" site, scroll-driven hero/reveal, a cinematic landing page, a buckssauce/Apple/Awwwards-style scroll site, or "build me a website like X" — for a product OR a service, person, place, or brand. Trigger words: 3D scroll, scroll animation, cinematic hero, fly-through, turntable, scroll site, landing page, portfolio site, agency site, Higgsfield site.
+description: "Build a cinematic '3D scroll' website of any kind from one prompt: Higgsfield hero clips sliced by ffmpeg into a scroll-scrubbed canvas, Lenis smooth scroll and a branded multi-section site on localhost. Use for 3D scroll, cinematic hero, fly-through, turntable, Apple/Awwwards-style scroll sites or 'build me a website like X'."
 ---
 
 # Scroll-Cinematic — one-prompt 3D product sites

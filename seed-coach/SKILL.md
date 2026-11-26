@@ -1,18 +1,6 @@
 ---
 name: seed-coach
-description: >-
-  Pitch Coach. Rehearses the investor call with you: drills the hard
-  questions investors ask (market, competition, traction, unit economics,
-  team, why now, risks, the ask), tailored to your own numbers from the
-  competitor scout, the financial model, the market size and the investor
-  you are meeting ("Rover has 515,771 ratings. Why will owners switch?"),
-  grades your written answers (a number, specifics, no hedging, under a
-  minute spoken, answer first) and writes a 20-minute plan for a booked
-  first call. Reads seed/competitors.json, model.json, market.json,
-  investors.json, pipeline.json and calls/. Use when the user says "prep me
-  for the call", "practice my pitch", "what will investors ask", "drill me",
-  "grade my answer", "mock investor", "call agenda", or after /seed-closer
-  books a call.
+description: "Rehearse investor calls: drill the hard questions using your own seed/ numbers, grade written answers, and write a 20-minute first-call plan. Use for 'prep me for the call', 'practice my pitch', 'drill me', 'mock investor', 'call agenda', or after /seed-closer books a call."
 argument-hint: "[drill | grade | agenda] [--investor ID]"
 ---
 

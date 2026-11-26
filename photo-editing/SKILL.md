@@ -1,6 +1,6 @@
 ---
 name: photo-editing
-description: Edit an uploaded photo with short codes — identity-locked portrait and photo editing (studio relight, background swap, outfit change, cleanup, upscale, headshot, restore, exposure fix, pose). Use when Nandan uploads a photo and types a code like /studio-quality or /background, or stacks several codes. Every edit keeps the person's real face unless told otherwise.
+description: "Identity-locked photo editing via stackable short codes (/studio-quality, /background, outfit, cleanup, upscale, headshot, restore, exposure, pose) that keep the person's real face. Use when Nandan uploads a photo and types a code."
 ---
 
 # Photo Editing (short codes)

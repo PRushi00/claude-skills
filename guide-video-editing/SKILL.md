@@ -1,6 +1,6 @@
 ---
 name: guide-video-editing
-description: Operating manual for editing real recorded footage locally and autonomously — talking-head videos, screen recordings, Shorts/Reels/TikToks — using on-machine engines (FFmpeg, Whisper, yt-dlp, Remotion, HyperFrames). Covers engine setup, learning an editing style into a brand kit, transcription and cut planning with an approval dashboard, and final render and export. Use when Nandan has raw footage to cut, caption and render, not generate from scratch.
+description: "Operating manual for editing real recorded footage (talking heads, screen recordings, Shorts/Reels) locally with FFmpeg, Whisper, yt-dlp, Remotion and HyperFrames: style kit, transcription, approved cut plan, render. Use when Nandan has raw footage to cut, caption and render, not to generate video."
 ---
 
 # Local Video Editing Guide

@@ -1,23 +1,6 @@
 ---
 name: seed-closer
-description: >-
-  The Closer. Sends personalised outreach emails to investors, manages the
-  conversations and keeps following up until an investor call is booked,
-  and nothing leaves the user's inbox without their yes. Drafts one RFC 5322
-  .eml per investor from seed/investors.json and a template (a real personal
-  line, the sender's real name and an opt-out line, generic lines refused),
-  shows the batch, records the user's yes word for word, enforces a daily cap
-  of 20, then Claude sends through the user's own Gmail connector where the
-  Allow once card is a second check. Schedules follow-ups on +3 and +7
-  business days (3 touches at most, never after a reply), sorts replies into
-  interested / question / not now / no / out of office, stops a thread for
-  good on a no, an opt-out or a bounce, writes a valid .ics invite and shows
-  the funnel. Reads seed/config.json and seed/investors.json, writes
-  seed/pipeline.json, seed/outreach/ and seed/calls/. Use when the user says
-  "email the investors", "send the outreach", "follow up with everyone who
-  hasn't replied", "who do I follow up with today", "sort my replies", "book
-  the call", "send her an invite", "how is the raise going", or after
-  /seed-investors ranks the list.
+description: "Draft, send (only after the user's recorded yes, max 20 a day, via their Gmail) and follow up personalised investor emails until a call is booked, sorting replies and writing .ics invites from seed/ files. Use for 'email the investors', 'follow up', 'sort my replies', 'book the call', 'how is the raise going', or after /seed-investors."
 argument-hint: "[draft | batch | due | inbox | book | status]"
 ---
 

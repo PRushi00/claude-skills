@@ -1,22 +1,6 @@
 ---
 name: seed-terms
-description: >-
-  Term Sheet Reader. Reads a SAFE or a term sheet in plain English, does the
-  dilution math and flags the clauses to ask a lawyer about. Works out what a
-  post-money SAFE owns at its cap and what it converts into at a priced round
-  (cap price vs discount price, whichever is lower), builds a priced round's
-  cap table with the option-pool shuffle (price per share, new shares, the
-  pool top-up, the effective pre-money, everyone's dilution), and scans a
-  pasted term sheet for the traps: liquidation preference over 1x,
-  participating preferred, full ratchet, redemption, cumulative dividends,
-  board control, operating vetoes, pay-to-play, drag-along, long no-shops,
-  exploding deadlines, founder vesting resets, super pro rata and MFN, each
-  with a severity and a question for the lawyer. Not legal advice. Writes
-  seed/terms/ with --write. Use when the user says "read this term sheet",
-  "is this a good deal", "what does this SAFE mean", "how much do I own
-  after", "how much dilution", "what's the option pool shuffle", "what is a
-  post-money cap", "any red flags in this", or when an investor sends terms
-  after a /seed-closer call.
+description: "Read a SAFE or term sheet in plain English, do the dilution and option-pool math, and flag risky clauses with questions for a lawyer (not legal advice). Use for 'read this term sheet', 'what does this SAFE mean', 'how much dilution', 'any red flags', or when terms arrive after a call."
 argument-hint: "[safe | round | scan FILE]"
 ---
 

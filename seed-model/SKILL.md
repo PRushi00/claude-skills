@@ -1,18 +1,6 @@
 ---
 name: seed-model
-description: >-
-  Financial Modeler. Builds the 36-month financial model behind your raise:
-  customers, orders, GMV, revenue (GMV x your take rate), contribution,
-  payroll, marketing (new customers x CAC), opex, net and cash, month by
-  month, then the numbers investors ask for: runway, the breakeven month,
-  peak burn, revenue for years 1 to 3, and the unit economics (contribution
-  per order, CAC payback, LTV:CAC). Checks that the use of funds adds up to
-  the raise and exports a CSV. Reads seed/assumptions.json, writes
-  seed/model.json for the business plan, the deck and the pitch coach. Use
-  when the user says "build my financial model", "how long will the money
-  last", "what's my runway", "when do we break even", "3-year projections",
-  "use of funds", "how much should I raise", "unit economics", "burn rate",
-  or before /seed-plan and /seed-deck.
+description: "Build the 36-month financial model (customers, GMV, revenue, costs, cash) with runway, breakeven, burn, unit economics and use of funds, into seed/model.json and CSV. Use for 'financial model', 'runway', 'break even', '3-year projections', 'how much should I raise', 'unit economics', or before /seed-plan."
 argument-hint: "[run | funds | csv] [--write]"
 ---
 

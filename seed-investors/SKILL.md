@@ -1,17 +1,6 @@
 ---
 name: seed-investors
-description: >-
-  Investor Finder. Researches the best investors for your idea from public
-  sources only (the firm's own site, public profiles found through web
-  search, SEC EDGAR Form D filings, the press) and ranks them by fit, 0 to
-  100, with the reasons and a source link on every row: stage, sectors,
-  check size against your ask, geography, how recent their last relevant
-  deal is, and a warm intro. Reads SEC Form D filings to see who in your
-  space raised, how much and when. Writes seed/investors.json for the
-  Closer and the Pitch Coach. Use when the user says "find investors",
-  "who should I pitch", "which VCs invest in pet tech", "build my investor
-  list", "rank these investors", "who funded companies like mine", "Form D",
-  or after /seed-plan, before /seed-closer.
+description: "Find and rank investors 0 to 100 by fit from public sources only (firm sites, profiles, SEC Form D, press), with reasons and a source on every row, into seed/investors.json. Use for 'find investors', 'who should I pitch', 'build my investor list', 'Form D', or after /seed-plan."
 argument-hint: "[\"your space in a few words\"] [--since YYYY-MM-DD]"
 ---
 

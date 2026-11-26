@@ -1,6 +1,6 @@
 ---
 name: lite-cge-monetization
-description: "Build a monetization plan for any YouTube channel or niche using Shane Hummus's layered income method. Use this whenever someone asks how to make money on YouTube, how to monetize their channel or niche, what income streams to add, whether their channel can be profitable, or how to turn views into revenue — even at 0 subscribers, and even if they phrase it casually. This is the free Lite version: direct and money-focused, it gives a specific next move, not a list of vague options."
+description: "Build a layered YouTube monetization plan for any channel or niche (Shane Hummus method) with one specific next move, even at 0 subscribers. Use when someone asks how to make money on YouTube, monetize a channel or add income streams (free Lite version)."
 ---
 
 LITE-CGE-MONETIZATION (Free Lite Version)

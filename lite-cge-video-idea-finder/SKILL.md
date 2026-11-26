@@ -1,6 +1,6 @@
 ---
 name: lite-cge-video-idea-finder
-description: "Find proven, low-risk YouTube video ideas using the Icahn Method — the same process behind channels with 1M+ subscribers. Walks you through niche keywords, filters for videos that prove demand, and hands you a ranked shortlist of ideas worth making. Use this whenever someone asks for video ideas, what videos to make, how to find topics, or says they're stuck on what to post next — even casually. This is the free Lite version: a fast, manual method anyone can run in YouTube search."
+description: "Find proven, low-risk YouTube video ideas with the Icahn Method (niche keywords, demand-proven videos, ranked shortlist) using plain YouTube search. Use when someone asks for video ideas or is stuck on what to post next (free Lite version)."
 ---
 
 LITE-CGE-VIDEO-IDEA-FINDER — Icahn Method (Free Lite Version)

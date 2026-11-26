@@ -1,6 +1,6 @@
 ---
 name: guide-ai-media
-description: Operating manual for AI media and content production — generated images, video, music, voice and 3D models, ads, product shots, social clips, explainers and demo videos. Use for StudioVerse demos, hackathon videos, product marketing and social content. Every paid generation needs approval.
+description: "Operating manual for AI media production (images, video, music, voice, 3D, ads, product shots, social clips, demo videos) for StudioVerse, hackathons and marketing. Every paid generation needs approval."
 ---
 
 # AI Media and Content Production Guide
