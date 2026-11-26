@@ -20,4 +20,4 @@ Drop a skill folder into your `~/.claude/skills/` directory (or the equivalent f
 
 ## License
 
-Skills are provided as-is for personal and educational use. Where a skill folder bundles third-party assets (see `archify/LICENSE`, `archify/THIRD_PARTY_NOTICES.md`), those files' own license terms apply to that folder only.
+Skills are provided as-is for personal and educational use. Where a skill folder bundles third-party work (see `archify/LICENSE` and `archify/THIRD_PARTY_NOTICES.md`, the `LICENSE` in each of Emil Kowalski's skill folders, and `cutaway/LICENSE`), that folder's own license terms apply to it.
