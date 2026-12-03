@@ -170,6 +170,8 @@ Write the piece list to `design-loop-progress.md` before starting the loop.
 
 ## 4.2 Builder
 
+**Palette lookup, before generating any color scheme:** check `references/sanzo-wada-combinations.json` (348 tested combinations, 159 named colors, from Sanzo Wada's *A Dictionary of Color Combinations*, MIT-licensed) for a combination that fits the brand and mood. Use one as-is or as a starting point before inventing hex values from scratch. If none fits, fall back to a UI-UX-Pro-Max-style palette dataset if one is installed, then generate new.
+
 For each piece:
 
 1. Prepare a focused implementation brief containing the user's goal, relevant requirements, design-system constraints, applicable `bar.md` mechanisms, files to modify, and acceptance conditions.
